@@ -1,0 +1,40 @@
+================================================================================
+NavalOps.io - ANDROID .APK & WINDOWS .EXE BUILDER GUIDE
+================================================================================
+
+This project keeps BOTH platform converters available side-by-side:
+
+  1. Windows Desktop (.exe):   build_windows_exe.bat  -> release-windows\
+  2. Android Mobile  (.apk):   build_android_apk.bat  -> release-android\
+
+--------------------------------------------------------------------------------
+1. BUILDING THE ANDROID .APK ON WINDOWS (build_android_apk.bat)
+--------------------------------------------------------------------------------
+  * Required Pre-Install: ONLY Node.js (v22 LTS for Windows)
+      https://nodejs.org/dist/v22.14.0/node-v22.14.0-x64.msi
+
+  * Automatic Toolchain Setup (handled automatically by build_android_apk.bat):
+      - Detects existing Java JDK 21+ (or Android Studio JBR); if not found,
+        downloads portable Microsoft OpenJDK 21 into android-apk\.toolchain\
+      - Detects existing Android SDK (or Android Studio SDK); if not found,
+        downloads Android Command-Line Tools & installs Android Platform 35
+        + Build-Tools 35.0.0 automatically
+      - Packages the full NavalOps.io game (Offline Solo + Live Multiplayer)
+        into an immersive landscape-locked APK with mobile touch controls
+
+  * Output File:
+      release-android\NavalOps.io-Android.apk
+
+--------------------------------------------------------------------------------
+2. INSTALLING THE .APK ON YOUR ANDROID PHONE
+--------------------------------------------------------------------------------
+  Option A (Direct Phone Install):
+    1. Copy release-android\NavalOps.io-Android.apk to your Android phone
+       (USB transfer, Google Drive, or messaging app).
+    2. Tap NavalOps.io-Android.apk on your phone and allow "Install unknown apps"
+       when prompted.
+    3. Launch NavalOps.io — works offline in Solo Bot Arena or online in Global Ocean.
+
+  Option B (USB ADB Install):
+    adb install -r release-android\NavalOps.io-Android.apk
+================================================================================

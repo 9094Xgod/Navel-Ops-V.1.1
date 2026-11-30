@@ -1,0 +1,15 @@
+{
+  "appId": "io.navalops.mobile",
+  "appName": "NavalOps.io",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "ais-pre-3iypgk2uqfxcqplok6hama-785415043392.asia-northeast1.run.app"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#020617",
+    "allowMixedContent": true
+  }
+}
