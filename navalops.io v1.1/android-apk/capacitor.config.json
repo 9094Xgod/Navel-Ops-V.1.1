@@ -1,0 +1,15 @@
+{
+  "appId": "io.navalops.mobile",
+  "appName": "NavalOps.io",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "navel-ops-v-1-1.onrender.com"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#020617",
+    "allowMixedContent": true
+  }
+}

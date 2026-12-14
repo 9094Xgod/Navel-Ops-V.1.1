@@ -1,0 +1,6 @@
+{
+  "name": "NavalOps.io - Massive Tactical Naval Combat",
+  "description": "Massive tactical naval warfare .io game. Command PT boats, destroyers, stealth cruisers, nuclear submarines, and supercarriers across a vast living ocean. Playable on PC and Mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
